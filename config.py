@@ -49,8 +49,8 @@ BASE_CURRENCY = "CHF"
 ACTIVE_ASSET = "VT"
 
 CURRENT_DATE = datetime.date.today()
-CURRENT_DEBT = 42800.89
-CURRENT_SMA = 15782.59
+CURRENT_DEBT = 42516.32
+CURRENT_SMA = 16119.49
 
 HOLDINGS = {
     "VT": 529,
@@ -66,32 +66,32 @@ HOLDINGS = {
     "US925524AH30": 2
 }
 
-MM_REQUIREMENTS = {
-    "VT": 0.25,
-    "CHDVD.SW": 0.25,
-    "MEUD.PA": 0.25,
-    "VNA.DE": 0.25,
-    "FLIN": 0.25,
-    "MC.PA": 0.25,
-    "SAP.DE": 0.25,
-    "DGE.L": 0.25,
-    "XS1970549561": 0.15,
-    "XS3114901336": 0.15,
-    "US925524AH30": 0.2972
-}
-
 IM_REQUIREMENTS = {
     "VT": 0.25,
-    "CHDVD.SW": 0.2875,
-    "MEUD.PA": 0.2875,
-    "VNA.DE": 0.2875,
+    "CHDVD.SW": 0.2872,
+    "MEUD.PA": 0.2864,
+    "VNA.DE": 0.2869,
     "FLIN": 0.2875,
-    "MC.PA": 0.2875,
-    "SAP.DE": 0.2875,
+    "MC.PA": 0.2861,
+    "SAP.DE": 0.2844,
     "DGE.L": 0.2875,
     "XS1970549561": 0.1875,
     "XS3114901336": 0.1875,
-    "US925524AH30": 0.3715
+    "US925524AH30": 0.3728
+}
+
+MM_REQUIREMENTS = {
+    "VT": 0.25,
+    "CHDVD.SW": 0.2498,
+    "MEUD.PA": 0.2490,
+    "VNA.DE": 0.2494,
+    "FLIN": 0.25,
+    "MC.PA": 0.2488,
+    "SAP.DE": 0.2473,
+    "DGE.L": 0.2500,
+    "XS1970549561": 0.15,
+    "XS3114901336": 0.15,
+    "US925524AH30": 0.2983
 }
 
 ASSET_CURRENCIES = {
@@ -118,7 +118,7 @@ ASSET_PROXIES = {
 
 BOND_REGISTRY = {
     "XS1970549561": {
-        "current_price_local": 845.79,
+        "current_price_local": 852.22,
         "maturity_date": datetime.date(2034, 4, 3),
         "coupon_rate": 0.035,
         "coupon_frequency": 1,
@@ -127,7 +127,7 @@ BOND_REGISTRY = {
         "proxy_duration": 6.39
     },
     "XS3114901336": {
-        "current_price_local": 973.63,
+        "current_price_local": 978.45,
         "maturity_date": datetime.date(2030, 9, 16),
         "coupon_rate": 0.0575,
         "coupon_frequency": 2,
@@ -136,7 +136,7 @@ BOND_REGISTRY = {
         "proxy_duration": 6.28
     },
     "US925524AH30": {
-        "current_price_local": 940.23,
+        "current_price_local": 931.64,
         "maturity_date": datetime.date(2030, 7, 30),
         "coupon_rate": 0.07875,
         "coupon_frequency": 2,
@@ -152,7 +152,7 @@ BOND_REGISTRY = {
 DEFAULT_MONTHLY_DEPOSIT_FUTURE = 1000.00
 
 DEPOSIT_SCHEDULE = [
-    (datetime.date(2026, 1, 1), datetime.date(2026, 12, 31), 300.00),
+    (datetime.date(2026, 1, 1), datetime.date(2026, 12, 31), 200.00),
     (datetime.date(2027, 1, 1), datetime.date(2027, 12, 31), 0.00),
     (datetime.date(2028, 1, 1), datetime.date(2028, 6, 30), 0.00),
     (datetime.date(2028, 7, 1), datetime.date(2028, 12, 31), 300.00),
